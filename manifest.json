@@ -1,16 +1,16 @@
 {
-  "slug": "meu-jogo",
-  "title": "Nome do meu jogo",
-  "author": "Seu nome",
-  "authorClass": "Sua turma",
+  "slug": "desafio-sudoku",
+  "title": "Desafio Sudoku",
+  "author": "Anna",
+  "authorClass": "9C",
   "discipline": "Matemática",
-  "grades": ["6º", "7º"],
-  "tags": ["palavra-chave", "outra-palavra"],
-  "description": "Uma frase curta que explica o que o jogo ensina.",
-  "instructions": "Como jogar, em uma ou duas frases.",
-  "duration": 5,
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["raciocínio lógico", "sudoku", "matemática", "lógica"],
+  "description": "Complete tabuleiros de Sudoku 4x4 e 6x6 usando o raciocínio dedutivo sem repetir números na linha, coluna ou bloco.",
+  "instructions": "Toque em um quadrado vazio do tabuleiro e escolha o número certo nos botões abaixo. Você tem 3 vidas para vencer as 5 fases.",
+  "duration": "2-4 min",
   "version": "1.0.0",
   "entry": "index.html",
   "cover": "cover.svg",
-  "createdAt": "2026-11-02"
+  "createdAt": "2026-12-01"
 }
