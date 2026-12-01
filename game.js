@@ -429,4 +429,9 @@ window.addEventListener("message", function (evento) {
   }
 });
 
-window.addEventListener
+window.addEventListener("resize", notificarAlturaPortal);
+
+window.addEventListener("DOMContentLoaded", function () {
+  iniciarJogo();
+  window.parent.postMessage({ type: "vrgame:ready" }, "*");
+});
